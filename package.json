@@ -1,0 +1,8 @@
+{
+  "name": "bc-devsecops-training",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "4.22.2",
+    "lodash": "4.17.15"
+  }
+}
